@@ -2,8 +2,8 @@ name: Sync Upstream
 
 on:
   schedule:
-    # 每天同步一次：UTC 20:51 即北京时间次日 04:51，比 Auto-Clean 提前 30 分钟。
-    - cron: '51 20 * * *'
+    # 每天北京时间 19:13（UTC 11:13）同步一次。
+    - cron: '13 11 * * *'
   workflow_dispatch:
     inputs:
       diagnostic_failure:
